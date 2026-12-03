@@ -37,7 +37,7 @@ def panel(w,h,r=20):
     return f'<rect width="{w}" height="{h}" rx="{r}" fill="url(#bg)" stroke="#dfe7f5"/><g filter="url(#blur)" opacity=".82"><ellipse class="drift" cx="125" cy="15" rx="210" ry="95" fill="url(#blue)"/><ellipse class="drift" cx="{w*.7}" cy="{h*.9}" rx="240" ry="110" fill="url(#violet)"/><ellipse class="float" cx="{w*.9}" cy="{h*.12}" rx="170" ry="100" fill="url(#mint)"/></g>'
 def save(name,w,h,label,body):
     CARDS.mkdir(parents=True, exist_ok=True)
-    out=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}"><title>{esc(label)}</title>{STYLE}{DEFS}{body}</svg>\\n'
+    out=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}"><title>{esc(label)}</title>{STYLE}{DEFS}{body}</svg>\n'
     (CARDS/f"{name}.svg").write_text(out, encoding="utf-8")
 
 def render_hero():
