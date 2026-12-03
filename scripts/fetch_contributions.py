@@ -17,7 +17,7 @@ def get(url: str, accept: str = "application/vnd.github+json") -> str:
 
 def contribution_days(login: str) -> list[dict]:
     html = get(f"https://github.com/users/{login}/contributions", "text/html")
-    cells = re.findall(r"<td\\b[^>]*>", html)
+    cells = re.findall(r"<td\b[^>]*>", html)
     attrs_re = re.compile(r'([a-zA-Z-]+)="([^"]*)"')
     id_to_date = {}
     for tag in cells:
@@ -27,8 +27,8 @@ def contribution_days(login: str) -> list[dict]:
             id_to_date[cell_id] = day
     if not id_to_date:
         raise RuntimeError("Could not parse GitHub contribution cells; keeping previous data.")
-    tooltips = re.findall(r'<tool-tip\\b[^>]*\\bfor="([^"]+)"[^>]*>(.*?)</tool-tip>', html, re.S)
-    count_re = re.compile(r"([\\d,]+)\\s+contribution")
+    tooltips = re.findall(r'<tool-tip\b[^>]*\bfor="([^"]+)"[^>]*>(.*?)</tool-tip>', html, re.S)
+    count_re = re.compile(r"([\d,]+)\s+contribution")
     counts = {}
     for target, label in tooltips:
         day = id_to_date.get(target)
@@ -55,7 +55,7 @@ def main() -> None:
         "repos": repositories(LOGIN),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(payload, indent=2) + "\\n", encoding="utf-8")
+    OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print(f"Updated {len(days)} daily contribution records for {LOGIN}")
 
 if __name__ == "__main__":
