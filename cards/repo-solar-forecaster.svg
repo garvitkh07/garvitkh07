@@ -5,14 +5,12 @@
 @keyframes drift{0%{transform:translateX(-18px)}50%{transform:translateX(18px)}100%{transform:translateX(-18px)}}
 @keyframes shine{0%{transform:translateX(-220px);opacity:0}12%{opacity:.55}35%,100%{transform:translateX(1000px);opacity:0}}
 @keyframes grow{from{transform:scaleY(.08);opacity:.25}to{transform:scaleY(1);opacity:1}}
-@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
 .in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
 .fade{animation:fade 1.2s ease both}
 .float{animation:float 8s ease-in-out infinite}
 .drift{animation:drift 18s ease-in-out infinite}
 .shine{animation:shine 8s ease-in-out 1.8s infinite}
 .bar{transform-box:fill-box;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
-.dot{animation:pulse 3.4s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style><defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f8ff"/><stop offset=".52" stop-color="#eff1ff"/><stop offset="1" stop-color="#f9f7ff"/></linearGradient>
@@ -20,7 +18,5 @@
 <radialGradient id="violet"><stop stop-color="#c7adff" stop-opacity=".7"/><stop offset="1" stop-color="#d5c4ff" stop-opacity="0"/></radialGradient>
 <radialGradient id="mint"><stop stop-color="#9ee7d2" stop-opacity=".55"/><stop offset="1" stop-color="#baf1e4" stop-opacity="0"/></radialGradient>
 <linearGradient id="ink"><stop stop-color="#15243c"/><stop offset="1" stop-color="#425a7b"/></linearGradient>
-<linearGradient id="accent"><stop stop-color="#6d7eea"/><stop offset=".52" stop-color="#9676ec"/><stop offset="1" stop-color="#54bfa6"/></linearGradient>
 <linearGradient id="green"><stop stop-color="#d9f7e5"/><stop offset=".25" stop-color="#a8ecc3"/><stop offset=".6" stop-color="#55cf8b"/><stop offset="1" stop-color="#13864b"/></linearGradient>
-<filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
-</defs><rect width="880" height="136" rx="18" fill="url(#bg)" stroke="#dfe7f5"/><g filter="url(#blur)" opacity=".82"><ellipse class="drift" cx="125" cy="15" rx="210" ry="95" fill="url(#blue)"/><ellipse class="drift" cx="616" cy="122.4" rx="240" ry="110" fill="url(#violet)"/><ellipse class="float" cx="792" cy="16.32" rx="170" ry="100" fill="url(#mint)"/></g><rect x="0" y="0" width="5" height="136" rx="2.5" fill="#5b9eca"/><text x="34" y="42" fill="#73829a" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2">04 / 04</text><text x="34" y="72" fill="#20324e" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Solar Panel Defect Forecaster</text><text x="34" y="98" fill="#61728c" font-family="Inter,Arial,sans-serif" font-size="12">Team project applying computer vision and ML to solar-panel defect analysis.</text><text x="830" y="42" text-anchor="end" fill="#5b9eca" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">PYTHON</text><text x="830" y="104" text-anchor="end" fill="#73829a" font-family="Inter,Arial,sans-serif" font-size="10" letter-spacing="1">OPEN PROJECT ↗</text></svg>
+<filter id="blur"><feGaussianBlur stdDeviation="25"/></filter></defs><rect width="880" height="136" rx="18" fill="url(#bg)" stroke="#dfe7f5"/><g filter="url(#blur)" opacity=".82"><ellipse class="drift" cx="125" cy="15" rx="210" ry="95" fill="url(#blue)"/><ellipse class="drift" cx="616.0" cy="122.4" rx="240" ry="110" fill="url(#violet)"/><ellipse class="float" cx="792.0" cy="16.32" rx="170" ry="100" fill="url(#mint)"/></g><rect x="0" y="0" width="5" height="136" rx="2.5" fill="#5b9eca"/><text x="34" y="42" fill="#73829a" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2">FEATURED PROJECT</text><text x="34" y="72" fill="#20324e" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Solar Panel Defect Forecaster</text><text x="34" y="99" fill="#61728c" font-family="Inter,Arial,sans-serif" font-size="12">Team computer-vision project for solar-panel defect analysis.</text><text x="830" y="42" text-anchor="end" fill="#5b9eca" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">PYTHON</text><text x="830" y="104" text-anchor="end" fill="#73829a" font-family="Inter,Arial,sans-serif" font-size="10" letter-spacing="1">OPEN PROJECT ↗</text></svg>
