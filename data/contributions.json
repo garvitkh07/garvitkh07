@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:08:28+00:00",
+  "generated_at": "2026-12-19T12:00:16+00:00",
   "source": "GitHub contribution calendar",
   "range": {
     "from": "2025-12-14",
@@ -1494,5 +1494,60 @@
   "profile": {
     "login": "garvitkh07"
   },
-  "repos": []
+  "repos": [
+    {
+      "name": "garvitkh07",
+      "language": "Python",
+      "stars": 0,
+      "description": "My Developer Identity"
+    },
+    {
+      "name": "garvit-portfolio",
+      "language": "HTML",
+      "stars": 0,
+      "description": "Personal Developer Portfolio"
+    },
+    {
+      "name": "Altiora",
+      "language": "PLpgSQL",
+      "stars": 0,
+      "description": "Altiora \u2014 Multi-tenant hospitality management MVP"
+    },
+    {
+      "name": "KairoX-0",
+      "language": null,
+      "stars": 0,
+      "description": "An AI-powered security testing platform designed to identify vulnerabilities, security weaknesses, and risky patterns in modern applications, especially projects built with AI and vibe-coding tools.  \u201cLet\u2019s hack your project before a real hacker does.\u201d"
+    },
+    {
+      "name": "Zicroxs-Vibe-Agent-",
+      "language": "Python",
+      "stars": 1,
+      "description": "A local-first AI coding agent powered by LLMs, with tool use, code execution, file operations, safety controls, memory, and testing workflows."
+    },
+    {
+      "name": "resume-generator-portfolio2",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "Resume generator portfolio"
+    },
+    {
+      "name": "AIML-CLASS-NOTEBOOK-",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "AIML CLASS NOTEBOOK GITHUB "
+    },
+    {
+      "name": "resume-portfolio-generator",
+      "language": "Python",
+      "stars": 0,
+      "description": "AI-Assisted Resume Portfolio Generator using Python and Gemini API"
+    },
+    {
+      "name": "sales-analytics-dashboard",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "Sales Analytics Dashboard with Supabase REST API"
+    }
+  ]
 }
